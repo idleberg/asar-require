@@ -11,6 +11,6 @@ Enable `require` to read scripts in [asar] packages.
 ## Usage
 
 ```js
-require('asar-require');
+require('@pulsar-edit/asar-require');
 require('/path/to/archive.asar/script');
 ```

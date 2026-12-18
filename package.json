@@ -1,6 +1,5 @@
 {
-  "main": "./lib/require.cjs",
-  "name": "asar-require",
+  "name": "@pulsar-edit/asar-require",
   "description": "Enable 'require' asar packages",
   "version": "0.3.0",
   "licenses": [
@@ -17,6 +16,7 @@
   "bugs": {
     "url": "https://github.com/electron/asar-require/issues"
   },
+  "main": "./lib/require.cjs",
   "scripts": {
     "build": "tsdown",
     "prepublish": "npm run build"

@@ -22,11 +22,11 @@
     "prepublish": "npm run build"
   },
   "dependencies": {
-    "@electron/asar": "^4.2.0"
+    "@electron/asar": "^4.3.4"
   },
   "devDependencies": {
     "@types/node": "^20.19.43",
-    "tsdown": "^0.22.2",
+    "tsdown": "^0.22.14",
     "typescript": "^6.0.3"
   }
 }
